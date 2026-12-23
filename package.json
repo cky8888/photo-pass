@@ -1,0 +1,14 @@
+{
+  "name": "photo-pass",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/smoke.cjs",
+    "test:core": "node tests/core.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.51.1",
+    "@napi-rs/canvas": "^0.1.80",
+    "sharp": "^0.34.0"
+  }
+}
